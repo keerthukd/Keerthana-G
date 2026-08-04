@@ -1,61 +1,82 @@
-# Hi there, I'm Keerthana G 👋
+
+# <h1 align="center">Hi 👋, I'm Keerthana G</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Java+%7C+DSA+%7C+MySQL+%7C+C;Always+Learning+New+Technologies" alt="Typing SVG" />
+</p>
+
+---
 
 ## 👩‍💻 About Me
 
-I'm **Keerthana G**, an Electronics and Communication Engineering graduate passionate about Software Development. I enjoy building applications using Java, solving programming challenges, and continuously learning new technologies.
+🎓 Electronics and Communication Engineering Graduate
 
-* 🎓 B.E. Electronics and Communication Engineering
-* 💻 Aspiring Software Developer
-* 🌱 Currently learning Python & Power BI and improving Java Development skills
-* 🚀 Interested in Java, SQL, and DSA
-* 📍 Trichy, Tamil Nadu, India
+💻 Passionate about Software Development and Problem Solving
 
----
+🌱 Currently Learning **Python, Power BI** and enhancing my **Java Development** skills
 
-## 🛠️ Technical Skills
+🚀 Interested in Java, SQL, Web Development, and Data Structures
 
-* **Programming Languages:** Java, C
-* **Database:** SQL (MySQL)
-* **Web Technologies:** HTML, CSS
-* **Core Concepts:** OOP, Data Structures, Algorithms, DBMS
-* **Tools:** VS Code, IntelliJ IDEA, Canva
+📍 Trichy, Tamil Nadu, India
 
 ---
 
-## 📌 Featured Projects
+## 🛠️ Tech Stack
 
-### 🥛 Dairy Product Billing & Management System
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,c,html,css,mysql,vscode,idea" />
+</p>
 
-A Java-based console application with Admin and Customer modules featuring billing, stock management, tax calculation, purchases, and returns.
 
-### 📚 Library Management System
+---
 
-A C-based console application with Admin and Student modules supporting book issue/return, searching, and file handling.
+## 🚀 Featured Projects
+
+📌 **Dairy Product Billing & Management System**
+
+- Java Console Application
+- Admin & Customer Modules
+- Billing, Stock Management, Tax Calculation
+
+📌 **Library Management System**
+
+- Developed using C
+- Admin & Student Modules
+- File Handling
+- Book Issue & Return
 
 ---
 
 ## 📜 Certifications
 
-* Core Java
-* Advanced C Programming
-* Data Structures & Algorithms
-* SQL Basics (SkillRack)
-* Claude 101 - Anthropic
-* Web Development Workshop
-* UI/UX Design Workshop
+- Core Java
+- Advanced C Programming
+- Data Structures & Algorithms
+- SQL Basics (SkillRack)
+- Claude 101
+- Web Development Workshop
+- UI/UX Design Workshop
 
 ---
 
-## 🎯 Career Objective
 
-To begin my career as a Software Developer where I can apply my technical knowledge, continuously learn new technologies, and contribute to building efficient software solutions.
+## 🌐 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/keerthana-gunasekaran-2879aa257">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+ <p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=keerthanaofl1108@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
+
 
 ---
 
-## 📫 Connect With Me
+## 💬 Quote
 
-📧 Email: **[keerthanaofl1108@gmail.com](mailto:keerthanaofl1108@gmail.com)**
-
-🔗 LinkedIn: **[www.linkedin.com/in/keerthana-gunasekaran-2879aa257](http://www.linkedin.com/in/keerthana-gunasekaran-2879aa257)**
-
-💻 GitHub: **github.com/keerthukd**
+> **"Learning never exhausts the mind. Every line of code is a step toward becoming a better developer."** 🚀
+```
