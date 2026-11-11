@@ -13,9 +13,9 @@
 
 💻 Passionate about Software Development and Problem Solving
 
-🌱 Currently Learning **Python, Power BI** and enhancing my **Java Development** skills
+🌱 Currently Learning **Python** and enhancing my **Java Development** skills
 
-🚀 Interested in Java, SQL, Web Development, and Data Structures
+🚀 Interested in Java, DSA using java, Python, MySQL, Web Development, and Power BI 
 
 📍 Trichy, Tamil Nadu, India
 
