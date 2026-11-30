@@ -24,39 +24,48 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,c,html,css,mysql,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,mysql,vscode,idea" />
+  <img src="https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
-
 
 ---
 
 ## 🚀 Featured Projects
 
+📌 **Car Parking Management System**
+- Developed using Core Java, OOP Concepts & MySQL
+- Admin Authentication & Vehicle Management
+- Parking Slot Allocation & Availability Tracking
+- Automated Parking Fee Calculation
+- Vehicle Entry/Exit & Parking History
+- Database Connectivity using JDBC
+
 📌 **Dairy Product Billing & Management System**
-
-- Java Console Application
+- Developed using Java Console Application
 - Admin & Customer Modules
-- Billing, Stock Management, Tax Calculation
+- Product Billing & Invoice Generation
+- Stock Management
+- Tax Calculation
 
-📌 **Library Management System**
-
-- Developed using C
-- Admin & Student Modules
-- File Handling
-- Book Issue & Return
+📌 **Olist E-Commerce Sales Dashboard**
+- Developed using Microsoft Power BI
+- Interactive E-Commerce Sales Dashboard
+- Data Analysis using 9 CSV Datasets
+- Data Modeling & Relationship Management
+- Business Insights through Interactive Visualizations
 
 ---
 
 ## 📜 Certifications
 
 - Core Java
-- Advanced C Programming
+- Python Programming
 - Data Structures & Algorithms
 - SQL Basics (SkillRack)
 - Claude 101
 - Web Development Workshop
 - UI/UX Design Workshop
-
+- Anthropic Claude 101
 ---
 
 
