@@ -139,5 +139,5 @@ Savitri Vidyasala Hindu Girls Hr. Sec. School (2019–2020)
 ---
 
 <p align="center">
-  <i>"Learning, building, and growing one step at a time."</i> 🚀
+  <i>"Learning never exhausts the mind. Every line of code is a step toward becoming a better developer."</i> 🚀
 </p>
