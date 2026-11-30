@@ -2,7 +2,7 @@
 # <h1 align="center">Hi 👋, I'm Keerthana G</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Java+%7C+DSA+%7C+MySQL+%7C+C;Always+Learning+New+Technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+Software+Developer;Java+%7C+DSA+%7C+MySQL+%7C+Python;Power+BI+%7C+HTML+%7C+CSS+%7C+JavaScript;Always+Learning+%26+Building+Projects" alt="Typing SVG" />
 </p>
 
 ---
